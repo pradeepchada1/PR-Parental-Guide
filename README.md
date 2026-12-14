@@ -2,7 +2,7 @@
 
 Consent-based Android family digital-wellbeing app.
 
-- Package: com.prparent.guide
+- Package: com.prparental.guide
 - Version: 1.0 (versionCode 1)
 - Parent and Participant modes
 
