@@ -5,10 +5,10 @@ plugins {
 }
 
 android {
-    namespace = "com.prparent.guide"
+    namespace = "com.prparental.guide"
     compileSdk = 36
     defaultConfig {
-        applicationId = "com.prparent.guide"
+        applicationId = "com.prparental.guide"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
